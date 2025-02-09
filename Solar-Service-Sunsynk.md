@@ -1,4 +1,3 @@
-# Solar Service Sunsynk
 # Service Mappings
 1. This mapping gives an understanding of how the data in the JSON corresponds to the elements on the interface. 
 # To Set System Mode
